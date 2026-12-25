@@ -58,7 +58,7 @@ COMP1531:
   required.
 
 * Implement improved data validation by using a library such as
-  [Zod](https://zod.dev/).
+  [Valibot](https://valibot.dev/).
 
 ## Thank you
 
